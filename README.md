@@ -19,3 +19,4 @@ Key tools are:
 •	DuckDuckGo Search API applied for tourist discovery 
 •	Libraries (pytesseract  | requests|  Pillow | python.dotenv | langchain.tools | langchain_community.utilities
 
+
